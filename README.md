@@ -1,0 +1,1 @@
+Python script, jež přečte CSV file, který vygneruje Adgame na VŠE při kurzu datové minimum a vrátí ideální nastavení do hry.
